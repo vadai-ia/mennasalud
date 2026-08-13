@@ -19,7 +19,7 @@ const testimonials = [
   {
     id: 3,
     name: 'Patricia V.',
-    location: 'Colombia',
+    location: 'México',
     text: 'La atención es cálida, profesional y completamente personalizada. Me sentí contenida desde el primer minuto. Lo recomiendo sin dudarlo.',
     rating: 5,
   },

@@ -9,6 +9,9 @@ import imgMariaVictoria from '../../assets/Images/doctors/maria-victoria.png'
 import imgAngelicaHuante from '../../assets/Images/doctors/Angelica-Huante.jpeg'
 import imgMiriamGarcia from '../../assets/Images/doctors/Miriam_Garcia.jpeg'
 
+const imgKarenGomez =
+  'https://res.cloudinary.com/dvxrojzi1/image/upload/v1786647704/Karen_Ioaly_G%C3%B3mez_L%C3%B3pez_jig9wf.png'
+
 const specialists = [
   {
     id: 2,
@@ -26,7 +29,7 @@ const specialists = [
     id: 4,
     name: 'Dra. Rocío Baide',
     specialty: 'Ginecóloga',
-    country: 'México y Honduras',
+    country: 'México',
     rating: 4.8,
     bio: 'Ginecóloga especializada en menopausia y salud hormonal, con enfoque integral y basado en evidencia para el bienestar femenino.',
     photo: imgRocioBaide,
@@ -39,7 +42,7 @@ const specialists = [
     id: 5,
     name: 'Dra. Diana Chacón',
     specialty: 'Ginecología y Obstetricia',
-    country: 'Colombia',
+    country: 'México',
     rating: 4.8,
     bio: 'Ginecóloga experta en menopausia, apasionada por el bienestar integral de la mujer en esta etapa de la vida.',
     photo: imgDianaChacon,
@@ -51,7 +54,7 @@ const specialists = [
     id: 6,
     name: 'Dra. María Victoria',
     specialty: 'Ginecología',
-    country: 'Ecuador',
+    country: 'México',
     rating: 4.8,
     bio: 'Dedicada al cuidado integral de la mujer, con un enfoque cercano y empático en cada consulta.',
     photo: imgMariaVictoria,
@@ -82,6 +85,15 @@ const specialists = [
     cedulas: [
       { label: 'Cédula Médico Cirujano', number: '15247846' },
     ],
+  },
+  {
+    id: 9,
+    name: 'Dra. Karen Ioaly Gómez López',
+    specialty: 'Ginecología',
+    country: 'México',
+    rating: 4.8,
+    bio: 'Enfocada en la salud hormonal de la mujer, acompaño cada consulta con escucha atenta, información clara y un plan personalizado para ti.',
+    photo: imgKarenGomez,
   },
 ]
 

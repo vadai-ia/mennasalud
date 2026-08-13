@@ -24,7 +24,7 @@ export default function GrowthSection() {
 
         <div className={styles.body}>
           <p>
-            Actualmente contamos con atención en ciertos países y seguimos
+            Actualmente contamos con atención en México y seguimos
             expandiendo nuestra red de especialistas.
           </p>
           <p>
