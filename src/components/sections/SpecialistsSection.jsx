@@ -94,6 +94,9 @@ const specialists = [
     rating: 4.8,
     bio: 'Enfocada en la salud hormonal de la mujer, acompaño cada consulta con escucha atenta, información clara y un plan personalizado para ti.',
     photo: imgKarenGomez,
+    cedulas: [
+      { label: 'Cédula Médico Cirujano y Partero', number: '13814966' },
+    ],
   },
 ]
 
