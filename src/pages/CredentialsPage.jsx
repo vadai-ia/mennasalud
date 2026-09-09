@@ -51,18 +51,6 @@ const doctors = [
     ],
   },
   {
-    name: 'Dra. Diana Milena Chacón Bravo',
-    country: 'Colombia',
-    cedulas: [
-      {
-        type: 'Médico — Registro RETHUS (Colombia)',
-        number: '1085304966',
-        institution: 'Universidad Cooperativa de Colombia',
-        verifiable: false,
-      },
-    ],
-  },
-  {
     name: 'Dra. Dania Montserrat Gálvez Acosta',
     country: 'México',
     cedulas: [
@@ -102,7 +90,7 @@ export default function CredentialsPage() {
 
     const metaTags = {
       description:
-        'Cédulas profesionales y credenciales verificables del equipo médico de Menna Salud. Ginecólogas especialistas en menopausia con formación en México, Colombia y Honduras.',
+        'Cédulas profesionales y credenciales verificables del equipo médico de Menna Salud. Ginecólogas especialistas en menopausia con formación en México y Honduras.',
       robots: 'index, follow',
       'og:title': 'Credenciales médicas | Menna Salud',
       'og:description':

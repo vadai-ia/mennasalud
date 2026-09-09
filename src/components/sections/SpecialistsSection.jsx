@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom'
 import StarRating from '../ui/StarRating'
 import styles from './SpecialistsSection.module.css'
 import imgDaniaGalvez from '../../assets/Images/doctors/Dania-galvez.png'
-import imgDianaChacon from '../../assets/Images/doctors/Diana_Chacon.png'
 import imgRocioBaide from '../../assets/Images/doctors/Rocio-Baide.png'
 import imgMariaVictoria from '../../assets/Images/doctors/maria-victoria.png'
 import imgAngelicaHuante from '../../assets/Images/doctors/Angelica-Huante.jpeg'
@@ -36,18 +35,6 @@ const specialists = [
     cedulas: [
       { label: 'Cédula Médico Cirujano (HN)', number: '14753678' },
       { label: 'Cédula Especialidad Gineco. y Obst. (MX)', number: '15177835' },
-    ],
-  },
-  {
-    id: 5,
-    name: 'Dra. Diana Chacón',
-    specialty: 'Ginecología y Obstetricia',
-    country: 'México',
-    rating: 4.8,
-    bio: 'Ginecóloga experta en menopausia, apasionada por el bienestar integral de la mujer en esta etapa de la vida.',
-    photo: imgDianaChacon,
-    cedulas: [
-      { label: 'Registro RETHUS (CO)', number: '1085304966' },
     ],
   },
   {
