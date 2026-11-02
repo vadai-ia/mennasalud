@@ -60,6 +60,11 @@ const doctors = [
         institution: 'Universidad de Guadalajara',
         verifiable: true,
       },
+      {
+        type: 'Cédula de Especialidad en Ginecología y Obstetricia',
+        number: '15792648',
+        verifiable: true,
+      },
     ],
   },
   {
@@ -151,7 +156,7 @@ export default function CredentialsPage() {
       <section className={styles.hero}>
         <div className="container">
           <h1 className={styles.heroTitle}>Credenciales médicas</h1>
-          <p className={styles.heroDate}>Última actualización: 24 de julio de 2026</p>
+          <p className={styles.heroDate}>Última actualización: 2 de noviembre de 2026</p>
         </div>
       </section>
 
@@ -204,7 +209,7 @@ export default function CredentialsPage() {
                         {c.institution}
                         {c.verifiable && (
                           <>
-                            {' · '}
+                            {c.institution && ' · '}
                             <a
                               href="https://www.gob.mx/cedulaprofesional"
                               target="_blank"

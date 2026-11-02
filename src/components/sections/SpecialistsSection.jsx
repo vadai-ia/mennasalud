@@ -22,6 +22,7 @@ const specialists = [
     photo: imgDaniaGalvez,
     cedulas: [
       { label: 'Cédula Médico Cirujano', number: '12253855' },
+      { label: 'Cédula Especialidad Gineco. y Obst.', number: '15792648' },
     ],
   },
   {
