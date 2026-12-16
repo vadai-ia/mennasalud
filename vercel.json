@@ -1,5 +1,8 @@
 {
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/" }
+  "redirects": [
+    { "source": "/terminos-y-condiciones", "destination": "https://mennahealth.com/terminos-y-condiciones", "permanent": false },
+    { "source": "/privacidad", "destination": "https://mennahealth.com/terminos-y-condiciones#privacidad", "permanent": false },
+    { "source": "/credenciales", "destination": "https://mennahealth.com/doctoras", "permanent": false },
+    { "source": "/:path*", "destination": "https://mennahealth.com/", "permanent": false }
   ]
 }
