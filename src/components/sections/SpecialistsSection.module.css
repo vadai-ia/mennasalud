@@ -185,7 +185,7 @@
 .cedulaList {
   margin-top: 12px;
   padding-top: 10px;
-  border-top: 1px solid rgba(73, 121, 117, 0.14);
+  border-top: 1px solid rgba(83, 23, 69, 0.14);
   display: flex;
   flex-direction: column;
   gap: 4px;
@@ -196,11 +196,11 @@
   font-family: var(--font-body);
   font-size: 11px;
   line-height: 1.4;
-  color: rgba(69, 85, 108, 0.72);
+  color: rgba(75, 63, 73, 0.72);
 }
 
 .cedulaLabel {
-  color: rgba(69, 85, 108, 0.55);
+  color: rgba(75, 63, 73, 0.55);
 }
 
 .cedulaNumber {
@@ -213,7 +213,7 @@
   margin-top: 24px;
   text-align: center;
   font-size: 13px;
-  color: rgba(69, 85, 108, 0.65);
+  color: rgba(75, 63, 73, 0.65);
   line-height: 1.6;
 }
 

@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { events } from '../../lib/analytics'
 import styles from './Footer.module.css'
-import logoWhite from '../../assets/logos/logo-white.svg'
+import logoWhite from '../../assets/logos/principal_off-white.svg'
 
 const footerLinks = [
   { label: 'Nosotros', href: '#nosotros' },

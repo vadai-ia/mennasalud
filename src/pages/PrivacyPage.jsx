@@ -167,18 +167,18 @@ export default function PrivacyPage() {
               <div style={{ overflowX: 'auto' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 14, marginTop: 12 }}>
                   <thead>
-                    <tr style={{ backgroundColor: 'rgba(73,121,117,0.08)' }}>
-                      <th style={{ textAlign: 'left', padding: '10px 12px', borderBottom: '1px solid rgba(73,121,117,0.15)' }}>Tercero</th>
-                      <th style={{ textAlign: 'left', padding: '10px 12px', borderBottom: '1px solid rgba(73,121,117,0.15)' }}>Finalidad</th>
-                      <th style={{ textAlign: 'left', padding: '10px 12px', borderBottom: '1px solid rgba(73,121,117,0.15)' }}>País</th>
+                    <tr style={{ backgroundColor: 'rgba(83,23,69,0.08)' }}>
+                      <th style={{ textAlign: 'left', padding: '10px 12px', borderBottom: '1px solid rgba(83,23,69,0.15)' }}>Tercero</th>
+                      <th style={{ textAlign: 'left', padding: '10px 12px', borderBottom: '1px solid rgba(83,23,69,0.15)' }}>Finalidad</th>
+                      <th style={{ textAlign: 'left', padding: '10px 12px', borderBottom: '1px solid rgba(83,23,69,0.15)' }}>País</th>
                     </tr>
                   </thead>
                   <tbody>
                     {transfers.map((t) => (
                       <tr key={t.name}>
-                        <td style={{ padding: '10px 12px', borderBottom: '1px solid rgba(73,121,117,0.08)' }}>{t.name}</td>
-                        <td style={{ padding: '10px 12px', borderBottom: '1px solid rgba(73,121,117,0.08)' }}>{t.purpose}</td>
-                        <td style={{ padding: '10px 12px', borderBottom: '1px solid rgba(73,121,117,0.08)' }}>{t.country}</td>
+                        <td style={{ padding: '10px 12px', borderBottom: '1px solid rgba(83,23,69,0.08)' }}>{t.name}</td>
+                        <td style={{ padding: '10px 12px', borderBottom: '1px solid rgba(83,23,69,0.08)' }}>{t.purpose}</td>
+                        <td style={{ padding: '10px 12px', borderBottom: '1px solid rgba(83,23,69,0.08)' }}>{t.country}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -197,18 +197,18 @@ export default function PrivacyPage() {
               <div style={{ overflowX: 'auto' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 14, marginTop: 12 }}>
                   <thead>
-                    <tr style={{ backgroundColor: 'rgba(73,121,117,0.08)' }}>
-                      <th style={{ textAlign: 'left', padding: '10px 12px', borderBottom: '1px solid rgba(73,121,117,0.15)' }}>Categoría</th>
-                      <th style={{ textAlign: 'left', padding: '10px 12px', borderBottom: '1px solid rgba(73,121,117,0.15)' }}>Ejemplos</th>
-                      <th style={{ textAlign: 'left', padding: '10px 12px', borderBottom: '1px solid rgba(73,121,117,0.15)' }}>Consentimiento</th>
+                    <tr style={{ backgroundColor: 'rgba(83,23,69,0.08)' }}>
+                      <th style={{ textAlign: 'left', padding: '10px 12px', borderBottom: '1px solid rgba(83,23,69,0.15)' }}>Categoría</th>
+                      <th style={{ textAlign: 'left', padding: '10px 12px', borderBottom: '1px solid rgba(83,23,69,0.15)' }}>Ejemplos</th>
+                      <th style={{ textAlign: 'left', padding: '10px 12px', borderBottom: '1px solid rgba(83,23,69,0.15)' }}>Consentimiento</th>
                     </tr>
                   </thead>
                   <tbody>
                     {cookies.map((c) => (
                       <tr key={c.type}>
-                        <td style={{ padding: '10px 12px', borderBottom: '1px solid rgba(73,121,117,0.08)' }}>{c.type}</td>
-                        <td style={{ padding: '10px 12px', borderBottom: '1px solid rgba(73,121,117,0.08)' }}>{c.example}</td>
-                        <td style={{ padding: '10px 12px', borderBottom: '1px solid rgba(73,121,117,0.08)' }}>{c.consent}</td>
+                        <td style={{ padding: '10px 12px', borderBottom: '1px solid rgba(83,23,69,0.08)' }}>{c.type}</td>
+                        <td style={{ padding: '10px 12px', borderBottom: '1px solid rgba(83,23,69,0.08)' }}>{c.example}</td>
+                        <td style={{ padding: '10px 12px', borderBottom: '1px solid rgba(83,23,69,0.08)' }}>{c.consent}</td>
                       </tr>
                     ))}
                   </tbody>

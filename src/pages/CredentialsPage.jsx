@@ -191,7 +191,7 @@ export default function CredentialsPage() {
                   className={styles.body}
                   style={{
                     fontSize: 13,
-                    color: 'rgba(69,85,108,0.6)',
+                    color: 'rgba(75,63,73,0.6)',
                     marginTop: -8,
                     marginBottom: 16,
                     textTransform: 'uppercase',
@@ -205,7 +205,7 @@ export default function CredentialsPage() {
                     <li key={c.number} className={styles.listItem}>
                       <strong>{c.type}:</strong> {c.number}
                       <br />
-                      <span style={{ fontSize: 13, color: 'rgba(69,85,108,0.7)' }}>
+                      <span style={{ fontSize: 13, color: 'rgba(75,63,73,0.7)' }}>
                         {c.institution}
                         {c.verifiable && (
                           <>

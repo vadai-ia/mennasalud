@@ -1,6 +1,10 @@
 /* ── Section ─────────────────────────────────── */
 .hero {
   background-color: var(--color-primary);
+  /* Degradado G02 "Crepúsculo" del manual: Violet Light, Brand Violet, Deep Plum */
+  background-image:
+    radial-gradient(ellipse 55% 70% at 100% 0%, rgba(170, 170, 255, 0.45) 0%, rgba(170, 170, 255, 0) 70%),
+    linear-gradient(135deg, #623B70 0%, #531745 65%);
   /* top: clears fixed navbar (24px gap + 64px pill + 32px breath = 120px) */
   padding-top: 120px;
   padding-bottom: 80px;
