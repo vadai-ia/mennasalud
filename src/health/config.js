@@ -4,8 +4,7 @@
 // ─────────────────────────────────────────
 
 // Embudo corto: /agendar en la plataforma de citas (decidido 16-dic).
-// Hoy el embudo público vive en /book de la plataforma; cuando exista
-// el embudo nuevo (slugs en español) sólo hay que cambiar esta línea.
+// Si la ruta cambia, sólo hay que cambiar esta línea.
 export const BOOKING_URL = 'https://citas.mennahealth.com/agendar'
 
 // Tienda Shopify (suplementos + ebooks).
