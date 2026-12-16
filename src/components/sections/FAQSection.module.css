@@ -25,12 +25,12 @@
 .list {
   max-width: 720px;
   margin-inline: auto;
-  border-top: 1px solid rgba(69, 85, 108, 0.15);
+  border-top: 1px solid rgba(75, 63, 73, 0.15);
 }
 
 /* ── Single item ──────────────────────────────────────── */
 .item {
-  border-bottom: 1px solid rgba(69, 85, 108, 0.15);
+  border-bottom: 1px solid rgba(75, 63, 73, 0.15);
 }
 
 /* ── Question button ──────────────────────────────────── */

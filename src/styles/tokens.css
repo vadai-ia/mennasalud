@@ -4,19 +4,19 @@
 
 :root {
   /* Colors */
-  --color-primary: #497975;
-  --color-secondary: #EAE0D7;
+  --color-primary: #531745;
+  --color-secondary: #F0EEFE;
   --color-base: #FFFFFF;
-  --color-text: #45556C;
+  --color-text: #4B3F49;
 
   /* Primary opacity scale */
-  --color-primary-90: rgba(73, 121, 117, 0.90);
-  --color-primary-80: rgba(73, 121, 117, 0.80);
-  --color-primary-60: rgba(73, 121, 117, 0.60);
-  --color-primary-40: rgba(73, 121, 117, 0.40);
-  --color-primary-20: rgba(73, 121, 117, 0.20);
-  --color-primary-10: rgba(73, 121, 117, 0.10);
-  --color-primary-05: rgba(73, 121, 117, 0.05);
+  --color-primary-90: rgba(83, 23, 69, 0.90);
+  --color-primary-80: rgba(83, 23, 69, 0.80);
+  --color-primary-60: rgba(83, 23, 69, 0.60);
+  --color-primary-40: rgba(83, 23, 69, 0.40);
+  --color-primary-20: rgba(83, 23, 69, 0.20);
+  --color-primary-10: rgba(83, 23, 69, 0.10);
+  --color-primary-05: rgba(83, 23, 69, 0.05);
 
   /* White opacity scale */
   --color-white-100: rgba(255, 255, 255, 1);
@@ -25,11 +25,11 @@
   --color-white-60:  rgba(255, 255, 255, 0.60);
 
   /* Text opacity */
-  --color-text-80: rgba(69, 85, 108, 0.80);
-  --color-text-60: rgba(69, 85, 108, 0.60);
+  --color-text-80: rgba(75, 63, 73, 0.80);
+  --color-text-60: rgba(75, 63, 73, 0.60);
 
   /* Borders */
-  --border-light: rgba(73, 121, 117, 0.12);
+  --border-light: rgba(83, 23, 69, 0.12);
 
   /* Typography */
   --font-heading: 'Playfair Display', Georgia, serif;

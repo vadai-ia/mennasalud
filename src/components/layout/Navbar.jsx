@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import Button from '../ui/Button'
 import styles from './Navbar.module.css'
-import logoGreen from '../../assets/logos/logo-green.svg'
+import logoGreen from '../../assets/logos/principal_bicolor.svg'
 
 const navLinks = [
   { label: 'Síntomas',              href: '/#propuesta'        },

@@ -37,7 +37,7 @@
 .card {
   background-color: var(--color-base);
   border-radius: var(--radius-md);
-  border: 1px solid rgba(69, 85, 108, 0.15);
+  border: 1px solid rgba(75, 63, 73, 0.15);
   padding: 32px;
   display: flex;
   flex-direction: column;
@@ -46,7 +46,7 @@
 
 /* Featured card (first) — tinted bg + primary-coloured border */
 .cardFeatured {
-  background-color: rgba(234, 224, 215, 0.2);
+  background-color: rgba(240, 238, 254, 0.2);
   border-color: var(--color-primary);
   border-width: 1.5px;
 }
@@ -124,9 +124,9 @@
   font-family: var(--font-body);
   font-size: 14px;
   font-weight: 500;
-  color: rgba(69, 85, 108, 0.45);
-  background-color: rgba(69, 85, 108, 0.08);
-  border: 1px solid rgba(69, 85, 108, 0.1);
+  color: rgba(75, 63, 73, 0.45);
+  background-color: rgba(75, 63, 73, 0.08);
+  border: 1px solid rgba(75, 63, 73, 0.1);
   border-radius: var(--radius-sm);
   cursor: default;
   pointer-events: none;
