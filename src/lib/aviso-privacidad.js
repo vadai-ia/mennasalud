@@ -7,9 +7,9 @@
 export const avisoPrivacidad = {
   version: '3.0',
   publicado: '2026-12-23',
-  vigente: '2027-01-11',
+  vigente: '2027-01-25',
   publicadoTexto: '23 de diciembre de 2026',
-  vigenteTexto: '11 de enero de 2027',
+  vigenteTexto: '25 de enero de 2027',
   cambios: [
     'Revisión de conversaciones de WhatsApp con apoyo de inteligencia artificial, ya sin datos que te identifiquen, para mejorar la atención. Es opcional y puedes oponerte (sección 3).',
     'Anthropic se agrega a la lista de proveedores (sección 5).',
@@ -237,7 +237,7 @@ export const avisoPrivacidad = {
     {
       titulo: '15. Versión de este aviso',
       bloques: [
-        { tipo: 'p', texto: '**Versión 3.0** · publicada el 23 de diciembre de 2026 · vigente a partir del 11 de enero de 2027. Hasta esa fecha sigue vigente la versión 2.0, de agosto de 2026, y ninguna conversación se revisa con inteligencia artificial para la finalidad secundaria descrita en la sección 3.' },
+        { tipo: 'p', texto: '**Versión 3.0** · publicada el 23 de diciembre de 2026 · vigente a partir del 25 de enero de 2027. Hasta esa fecha sigue vigente la versión 2.0, de agosto de 2026, y ninguna conversación se revisa con inteligencia artificial para la finalidad secundaria descrita en la sección 3.' },
         { tipo: 'p', texto: 'El consentimiento otorgado por la usuaria se asocia a la versión vigente al momento de otorgarlo. Las versiones anteriores se conservan para efectos de acreditación del consentimiento y pueden solicitarse a [privacidad@mennasalud.com](mailto:privacidad@mennasalud.com).' },
       ],
     },
